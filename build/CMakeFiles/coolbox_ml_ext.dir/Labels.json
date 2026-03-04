@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_ml_ext"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_ml_ext.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_ml_ext-complete.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-build.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-configure.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-download.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-install.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-mkdir.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-patch.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/coolbox_ml_ext-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"coolbox_ml_ext"
+		],
+		"name" : "coolbox_ml_ext"
+	}
+}

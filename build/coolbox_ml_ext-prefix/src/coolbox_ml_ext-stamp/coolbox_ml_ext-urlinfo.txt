@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/opt/homebrew/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/download-coolbox_ml_ext.cmake;COMMAND;/opt/homebrew/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/verify-coolbox_ml_ext.cmake;COMMAND;/opt/homebrew/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_ml_ext-prefix/src/coolbox_ml_ext-stamp/extract-coolbox_ml_ext.cmake
+source_dir=/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox-ml-src
+work_dir=/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build
+url(s)=https://github.com/MeanderingAI/CoolBox/releases/download/v1.0.33/coolbox-ml-macos-arm64-v1.0.33.tar.gz
+hash=
+      no_extract=
+

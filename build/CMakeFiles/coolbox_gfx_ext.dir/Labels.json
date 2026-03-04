@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_gfx_ext"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_gfx_ext.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/CMakeFiles/coolbox_gfx_ext-complete.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-build.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-configure.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-download.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-install.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-mkdir.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-patch.rule"
+		},
+		{
+			"file" : "/Users/mehranghamaty/Documents/GitHub/PCA_VAE/build/coolbox_gfx_ext-prefix/src/coolbox_gfx_ext-stamp/coolbox_gfx_ext-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"coolbox_gfx_ext"
+		],
+		"name" : "coolbox_gfx_ext"
+	}
+}
